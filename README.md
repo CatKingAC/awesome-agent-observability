@@ -176,6 +176,7 @@ Tools that check whether an Agent Skill is loaded when it should be and whether 
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Runs input/output validators around a model call and enforces structured output.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - NVIDIA toolkit for input, output, dialogue, and tool rails defined in Colang and Python.
 - [OpenAI Guardrails](https://github.com/openai/openai-guardrails-python) - Drop-in OpenAI client wrapper that runs configurable input and output checks (keywords, secret keys, PII, URLs, moderation, jailbreak and prompt-injection detection) and raises on a tripwire; preview release.
+- [Little Canary](https://github.com/hermes-labs-ai/little-canary) - Screens untrusted text for prompt injection and reports a routing verdict alongside which checks ran.
 - [garak](https://github.com/NVIDIA/garak) - LLM vulnerability scanner probing for jailbreaks, prompt injection, and data leakage.
 - [PyRIT](https://github.com/microsoft/PyRIT) - Microsoft AI Red Team's toolkit that sends single-turn or adaptive multi-turn attacks, optionally transformed by converters such as Base64, to a model, an HTTP endpoint, or a browser-driven app, and scores the responses with deterministic or LLM-judge scorers, from Python, a CLI scanner, or a web GUI; MIT.
 - [DeepTeam](https://github.com/confident-ai/deepteam) - Red-teaming framework that simulates jailbreaks, prompt injection, and related attacks against LLM and agent apps, built on DeepEval.
