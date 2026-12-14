@@ -125,6 +125,7 @@ Telemetry, usage, and cost analysis for CLI coding agents such as Claude Code, C
 - [ccusage](https://github.com/ccusage/ccusage) - CLI that reads the local session logs of Claude Code, Codex, OpenCode, and other coding-agent CLIs and reports token use and estimated cost by day, week, month, or session, and for Claude Code by 5-hour billing block; MIT.
 - [Verovo](https://github.com/roy-tong/Verovo) - Local CLI, formerly AgentMeasure, whose `check` command reads Codex and Claude Code session logs and reports duplicate records, retry chains, and repeated tool failures, marking what the logs cannot decide as UNPROVABLE; most of its other commands audit AI vendor bills against usage records; MIT.
 - [ranwhat](https://github.com/MatijaMiki/ranwhat) - CLI that reads the session history that Claude Code and 29 other coding agents keep on your machine and reports, after the fact, the risky actions they ran (credential file reads, destructive Git commands and deletes, package publishing) and the secrets left in the transcripts; MIT, with an optional paid hosted plan for syncing findings across machines.
+- [TRACES.md](https://github.com/MaxonT/TRACES.md) - Plain-text, append-only task trace format that an agent writes one line per tool call into, plus a standard-library `traces` CLI that runs a command and records its real exit code, rejects a trace that marks a failed step as ok, and reports failure rates per tool and per command; MIT.
 
 ## Evaluation and testing
 
