@@ -89,7 +89,7 @@ Last verified 2026-11-16 from each project's docs or repository; the source for 
 | Braintrust       | Closed                                | Data plane only (BYOC) | Yes            | Yes                    | Yes            |
 | AgentOps         | MIT SDK; app Elastic License 2.0      | Yes                    | Not documented | Not documented         | Not documented |
 | Noveum Trace     | Apache-2.0 SDK; hosted backend        | Not documented         | Not documented | Not documented         | Not documented |
-| Agnost AI        | Closed; MIT SDKs                      | Not documented         | Yes            | Yes                    | Yes            |
+| Agnost AI        | Closed; MIT SDKs                      | Enterprise plan        | Yes            | Yes                    | Yes            |
 
 - [Langfuse](https://github.com/langfuse/langfuse) - Self-hostable tracing, prompt management, datasets, and evals; ingests OTel as well as its own SDKs; open-core, MIT outside the `ee/` directories.
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Trace viewer and eval workbench that runs locally in a notebook or as a server; source-available under the Elastic License 2.0.
