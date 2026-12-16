@@ -105,7 +105,7 @@ Last verified 2026-11-16 from each project's docs or repository; the source for 
 - [AgentOps](https://github.com/AgentOps-AI/agentops) - Python SDK for session replay, cost tracking, and tracing across CrewAI, OpenAI Agents SDK, LangChain, AG2, and others; the SDK is MIT, the self-hostable app is Elastic License 2.0.
 - [Noveum Trace](https://github.com/Noveum/noveum-trace) - Python SDK whose context managers trace operations, LLM calls, and agent steps and send them over HTTPS to the hosted Noveum platform or a custom endpoint; the SDK is Apache-2.0, the backend is hosted.
 - [Agnost AI](https://docs.agnost.ai/online-evals) - Hosted platform that has an LLM judge each finished agent conversation against plain-English rules, labels user intent, and sends Slack or email alerts that can open a fix pull request; ingests OpenTelemetry, the Python and TypeScript conversation SDKs are MIT, the backend is hosted and closed source.
-- [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) - Verifies the signature and payload hash of an issued LLM measurement record via the hosted NeoMundi backend; Apache-2.0 SDK.
+- [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) - Python SDK that verifies the payload hash and signature of an issued LLM measurement record through the hosted NeoMundi backend; the SDK is Apache-2.0, the backend is hosted and metered.
 
 ## Trace backends
 
