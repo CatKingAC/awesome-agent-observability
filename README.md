@@ -207,6 +207,7 @@ Tools that check what an MCP server does: protocol conformance, manual calls, an
 - [MCPMark](https://github.com/eval-sys/mcpmark) - Benchmark of tasks over real Filesystem, GitHub, Notion, PostgreSQL, and Playwright MCP servers, each run from a fresh copy of its environment and checked by a per-task verification script, with models called through LiteLLM; Apache-2.0.
 - [MCP-Universe](https://github.com/SalesforceAIResearch/MCP-Universe) - Salesforce framework and benchmark that runs agents against real MCP servers for maps, finance, GitHub, browser, and other tasks and grades their outputs with rule-based evaluators; Apache-2.0.
 - [MCP-Atlas](https://github.com/scaleapi/mcp-atlas) - Runs an agent against 36 real MCP servers (20 without API keys) in a Docker sandbox on 500 public tasks and scores the final answer with an LLM judge on claim coverage, plus a diagnostic taxonomy of tool-call and cognitive failures; MIT.
+- [MCP Checkup](https://mcpcheckup.com/agents) - Hosted service that checks tracked public remote MCP servers on a schedule for reachability, protocol revision, handshake, tool list and TLS certificate, keeps a history of tool and schema changes, and publishes Ed25519-signed DSSE attestations that anyone can verify offline against its published key list; hosted and proprietary, with the check definitions and an offline verifier in [mcpcheckup/checks](https://github.com/mcpcheckup/checks) (Apache-2.0).
 
 ## Model Context Protocol
 
